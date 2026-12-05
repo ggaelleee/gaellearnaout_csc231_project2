@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class LevelExit : MonoBehaviour
 {
@@ -13,5 +14,11 @@ public class LevelExit : MonoBehaviour
         other.attachedRigidbody.simulated = false;
         winMessage.SetActive(true);
         GetComponent<BoxCollider2D>().enabled = false;
+    }
+
+    public void ContinueToLevel02()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Level02");
     }
 }

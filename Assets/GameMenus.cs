@@ -11,9 +11,11 @@ public class GameMenus : MonoBehaviour
 
     private void Start()
     {
-        titlePanel.SetActive(true);
+        bool showTitle = gameObject.scene.name == "Level01";
+
+        titlePanel.SetActive(showTitle);
         pausePanel.SetActive(false);
-        Time.timeScale = 0f;
+        Time.timeScale = showTitle ? 0f : 1f;
     }
 
     private void Update()
@@ -47,14 +49,12 @@ public class GameMenus : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
-    
-       public void Quit()
+    public void Quit()
     {
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #else
-    Application.Quit();
+        Application.Quit();
 #endif
-  
-}
+    }
 }

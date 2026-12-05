@@ -1,0 +1,1911 @@
+fileFormatVersion: 2
+guid: 21107a43f16addc4f888c88dc075dc61
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -668260089522846928
+    second: Pixel art medieval wall torch_0
+  - first:
+      213: -2566578001182502354
+    second: Pixel art medieval wall torch_1
+  - first:
+      213: 2477521133419925313
+    second: Pixel art medieval wall torch_2
+  - first:
+      213: 8260667536268584682
+    second: Pixel art medieval wall torch_3
+  - first:
+      213: -8478859307373378927
+    second: Pixel art medieval wall torch_4
+  - first:
+      213: -267337170635737836
+    second: Pixel art medieval wall torch_5
+  - first:
+      213: -7845756475754917009
+    second: Pixel art medieval wall torch_6
+  - first:
+      213: -9100502416216417034
+    second: Pixel art medieval wall torch_7
+  - first:
+      213: 509102349756788185
+    second: Pixel art medieval wall torch_8
+  - first:
+      213: 2773466866701076430
+    second: Pixel art medieval wall torch_9
+  - first:
+      213: 3772864564079701093
+    second: Pixel art medieval wall torch_10
+  - first:
+      213: -4312740791231137610
+    second: Pixel art medieval wall torch_11
+  - first:
+      213: -7256001492457649732
+    second: Pixel art medieval wall torch_12
+  - first:
+      213: -712318305186272550
+    second: Pixel art medieval wall torch_13
+  - first:
+      213: 1490095575590595296
+    second: Pixel art medieval wall torch_14
+  - first:
+      213: 2395326251539156478
+    second: Pixel art medieval wall torch_15
+  - first:
+      213: 5390583823804825815
+    second: Pixel art medieval wall torch_16
+  - first:
+      213: 1482948316541162706
+    second: Pixel art medieval wall torch_17
+  - first:
+      213: 1415370386529141966
+    second: Pixel art medieval wall torch_18
+  - first:
+      213: 3281281613683210119
+    second: Pixel art medieval wall torch_19
+  - first:
+      213: -526326301244136744
+    second: Pixel art medieval wall torch_20
+  - first:
+      213: 2175639712598490582
+    second: Pixel art medieval wall torch_21
+  - first:
+      213: -2529695028035522857
+    second: Pixel art medieval wall torch_22
+  - first:
+      213: 7880501109670529965
+    second: Pixel art medieval wall torch_23
+  - first:
+      213: -6118640175772196633
+    second: Pixel art medieval wall torch_24
+  - first:
+      213: 1602163242360878183
+    second: Pixel art medieval wall torch_25
+  - first:
+      213: 42274837675204863
+    second: Pixel art medieval wall torch_26
+  - first:
+      213: 4216600715269290457
+    second: Pixel art medieval wall torch_27
+  - first:
+      213: 7646165521535092738
+    second: Pixel art medieval wall torch_28
+  - first:
+      213: 1851042496541384782
+    second: Pixel art medieval wall torch_29
+  - first:
+      213: -1845266123915030756
+    second: Pixel art medieval wall torch_30
+  - first:
+      213: 3909450230350139806
+    second: Pixel art medieval wall torch_31
+  - first:
+      213: 8067789446519742990
+    second: Pixel art medieval wall torch_32
+  - first:
+      213: 8916947551659932934
+    second: Pixel art medieval wall torch_33
+  - first:
+      213: -6486159834431073937
+    second: Pixel art medieval wall torch_34
+  - first:
+      213: 6626042945954777558
+    second: Pixel art medieval wall torch_35
+  - first:
+      213: -7453540369685120152
+    second: Pixel art medieval wall torch_36
+  - first:
+      213: -7401898518432391202
+    second: Pixel art medieval wall torch_37
+  - first:
+      213: 7044142851267791662
+    second: Pixel art medieval wall torch_38
+  - first:
+      213: 2284724855312780351
+    second: Pixel art medieval wall torch_39
+  - first:
+      213: -3200854863357762182
+    second: Pixel art medieval wall torch_40
+  - first:
+      213: -4445197801656288228
+    second: Pixel art medieval wall torch_41
+  - first:
+      213: 3803424224996404707
+    second: Pixel art medieval wall torch_42
+  - first:
+      213: 1974583517811349984
+    second: Pixel art medieval wall torch_43
+  - first:
+      213: -1757262777855119399
+    second: Pixel art medieval wall torch_44
+  - first:
+      213: 8676059505641709795
+    second: Pixel art medieval wall torch_45
+  - first:
+      213: 8250067147740981704
+    second: Pixel art medieval wall torch_46
+  - first:
+      213: 6245126598809549933
+    second: Pixel art medieval wall torch_47
+  - first:
+      213: -5684316351816131154
+    second: Pixel art medieval wall torch_48
+  - first:
+      213: -4451973053887509861
+    second: Pixel art medieval wall torch_49
+  - first:
+      213: -3361480327152669999
+    second: Pixel art medieval wall torch_50
+  - first:
+      213: -2861189559581556090
+    second: Pixel art medieval wall torch_51
+  - first:
+      213: 5237449211913913917
+    second: Pixel art medieval wall torch_52
+  - first:
+      213: -1222079383078461127
+    second: Pixel art medieval wall torch_53
+  - first:
+      213: 589918654803344327
+    second: Pixel art medieval wall torch_54
+  - first:
+      213: -8822775586969809006
+    second: Pixel art medieval wall torch_55
+  - first:
+      213: -3108776449929614935
+    second: Pixel art medieval wall torch_56
+  - first:
+      213: 8307122514486337972
+    second: Pixel art medieval wall torch_57
+  - first:
+      213: -1878028257576530289
+    second: Pixel art medieval wall torch_58
+  - first:
+      213: 6720338082624700998
+    second: Pixel art medieval wall torch_59
+  - first:
+      213: 7013556163263784405
+    second: Pixel art medieval wall torch_60
+  - first:
+      213: -6067075983318857599
+    second: Pixel art medieval wall torch_61
+  - first:
+      213: 1121575229548595676
+    second: Pixel art medieval wall torch_62
+  - first:
+      213: -8064640740546333767
+    second: Pixel art medieval wall torch_63
+  - first:
+      213: 898594910381269768
+    second: Pixel art medieval wall torch_64
+  - first:
+      213: -6222100667945867171
+    second: Pixel art medieval wall torch_65
+  - first:
+      213: 8403487750129803716
+    second: Pixel art medieval wall torch_66
+  - first:
+      213: 106859786497587446
+    second: Pixel art medieval wall torch_67
+  - first:
+      213: -1881410095652980504
+    second: Pixel art medieval wall torch_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 23
+        width: 1171
+        height: 1224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0338b6a3dfcd9b6f0800000000000000
+      internalID: -668260089522846928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_1
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1238
+        width: 97
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e225f2ff7eea16cd0800000000000000
+      internalID: -2566578001182502354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_2
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1221
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f8409285ce16220800000000000000
+      internalID: 2477521133419925313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_3
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1220
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6e3ea7b59c3a270800000000000000
+      internalID: 8260667536268584682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_4
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1179
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192ce73026a055a80800000000000000
+      internalID: -8478859307373378927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_5
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1183
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415bffc724a3a4cf0800000000000000
+      internalID: -267337170635737836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_6
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1175
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63586ccd064e1390800000000000000
+      internalID: -7845756475754917009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_7
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc16dbd44584b180800000000000000
+      internalID: -9100502416216417034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_8
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1158
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dde197c3e1b01700800000000000000
+      internalID: 509102349756788185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_9
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1132
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7880abb655d7620800000000000000
+      internalID: 2773466866701076430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_10
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1134
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c21afd458eb5430800000000000000
+      internalID: 3772864564079701093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_11
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1011
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8b45aa9111624c0800000000000000
+      internalID: -4312740791231137610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_12
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1006
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb98b5826118d4b90800000000000000
+      internalID: -7256001492457649732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_13
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 968
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada2d5486465d16f0800000000000000
+      internalID: -712318305186272550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1000
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea6578f702eda410800000000000000
+      internalID: 1490095575590595296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_15
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1004
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdc828e888ed3120800000000000000
+      internalID: 2395326251539156478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 982
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d08add5d633fca40800000000000000
+      internalID: 5390583823804825815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_17
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 867
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d413bb03ad749410800000000000000
+      internalID: 1482948316541162706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_18
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 939
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec44daa1ed764a310800000000000000
+      internalID: 1415370386529141966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_19
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 938
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787bb9f1e34798d20800000000000000
+      internalID: 3281281613683210119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_20
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 939
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2e562840d12b8f0800000000000000
+      internalID: -526326301244136744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_21
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 900
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd7aa4aacc613e10800000000000000
+      internalID: 2175639712598490582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_22
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 890
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7deeedf56c7b4ecd0800000000000000
+      internalID: -2529695028035522857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_23
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 867
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabcbfda10a2d5d60800000000000000
+      internalID: 7880501109670529965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_24
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 851
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e02aa69d29361ba0800000000000000
+      internalID: -6118640175772196633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_25
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 835
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764bb15faf60c3610800000000000000
+      internalID: 1602163242360878183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 795
+        width: 83
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0619aadb0369000800000000000000
+      internalID: 42274837675204863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_27
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 811
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9b8419200648a30800000000000000
+      internalID: 4216600715269290457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_28
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 825
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20840fcd703ac1a60800000000000000
+      internalID: 7646165521535092738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_29
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 803
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e406086e75930b910800000000000000
+      internalID: 1851042496541384782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_30
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 811
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f8bf7ac3c4466e0800000000000000
+      internalID: -1845266123915030756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_31
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 777
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91d6177548214630800000000000000
+      internalID: 3909450230350139806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_32
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 787
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e026472b1cb86ff60800000000000000
+      internalID: 8067789446519742990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_33
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 778
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dba71ed8c5fbb70800000000000000
+      internalID: 8916947551659932934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_34
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 594
+        width: 49
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f615458eef78cf5a0800000000000000
+      internalID: -6486159834431073937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_35
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 714
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d90e1cf3fe64fb50800000000000000
+      internalID: 6626042945954777558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_36
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 618
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b72e93684bf8890800000000000000
+      internalID: -7453540369685120152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_37
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 610
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfd851b38c274990800000000000000
+      internalID: -7401898518432391202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_38
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 542
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b8cec0a92d1c160800000000000000
+      internalID: 7044142851267791662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_39
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 570
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c8c62a629f4bf10800000000000000
+      internalID: 2284724855312780351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_40
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 377
+        width: 74
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75aafbe5774493d0800000000000000
+      internalID: -3200854863357762182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_41
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 513
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cfdeba62c7f42c0800000000000000
+      internalID: -4445197801656288228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_42
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 531
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eda6056e2a78c430800000000000000
+      internalID: 3803424224996404707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_43
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 518
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e99c766f31276b10800000000000000
+      internalID: 1974583517811349984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_44
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 529
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfedec50d2fc97e0800000000000000
+      internalID: -1757262777855119399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_45
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 526
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0ece3172e876870800000000000000
+      internalID: 8676059505641709795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_46
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 495
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9a8323c502e7270800000000000000
+      internalID: 8250067147740981704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_47
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 511
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cf263bd852ba650800000000000000
+      internalID: 6245126598809549933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_48
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 471
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead1e0315604d11b0800000000000000
+      internalID: -5684316351816131154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_49
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 470
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a8c65581a6732c0800000000000000
+      internalID: -4451973053887509861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_50
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 435
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae99cc37f9951d0800000000000000
+      internalID: -3361480327152669999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_51
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 449
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682c51a31430b48d0800000000000000
+      internalID: -2861189559581556090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_52
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 369
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36474d1f482fa840800000000000000
+      internalID: 5237449211913913917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_53
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 337
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931a744a64d4a0fe0800000000000000
+      internalID: -1222079383078461127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_54
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 256
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbfde914efcf2800800000000000000
+      internalID: 589918654803344327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_55
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 280
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f0da549543f8580800000000000000
+      internalID: -8822775586969809006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_56
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 264
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a968df2a486bd4d0800000000000000
+      internalID: -3108776449929614935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_57
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 256
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1ab95f9e3d84370800000000000000
+      internalID: 8307122514486337972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_58
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 242
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e410dff37efe5e0800000000000000
+      internalID: -1878028257576530289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_59
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 224
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642006951ef634d50800000000000000
+      internalID: 6720338082624700998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_60
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 239
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5e69bcb28255160800000000000000
+      internalID: 7013556163263784405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_61
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 222
+        width: 82
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188c9f4b98a6dcba0800000000000000
+      internalID: -6067075983318857599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_62
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 220
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd90f1a9ab2a09f00800000000000000
+      internalID: 1121575229548595676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_63
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 224
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3b79a89f3a41090800000000000000
+      internalID: -8064640740546333767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_64
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 184
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803ef3e5f43787c00800000000000000
+      internalID: 898594910381269768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_65
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 184
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58ad5a9868a6a9a0800000000000000
+      internalID: -6222100667945867171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_66
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c165dcc59f2f9470800000000000000
+      internalID: 8403487750129803716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_67
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 64
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f876fed864ab7100800000000000000
+      internalID: 106859786497587446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel art medieval wall torch_68
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 39
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e835c37c73e3e5e0800000000000000
+      internalID: -1881410095652980504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel art medieval wall torch_0: -668260089522846928
+      Pixel art medieval wall torch_1: -2566578001182502354
+      Pixel art medieval wall torch_10: 3772864564079701093
+      Pixel art medieval wall torch_11: -4312740791231137610
+      Pixel art medieval wall torch_12: -7256001492457649732
+      Pixel art medieval wall torch_13: -712318305186272550
+      Pixel art medieval wall torch_14: 1490095575590595296
+      Pixel art medieval wall torch_15: 2395326251539156478
+      Pixel art medieval wall torch_16: 5390583823804825815
+      Pixel art medieval wall torch_17: 1482948316541162706
+      Pixel art medieval wall torch_18: 1415370386529141966
+      Pixel art medieval wall torch_19: 3281281613683210119
+      Pixel art medieval wall torch_2: 2477521133419925313
+      Pixel art medieval wall torch_20: -526326301244136744
+      Pixel art medieval wall torch_21: 2175639712598490582
+      Pixel art medieval wall torch_22: -2529695028035522857
+      Pixel art medieval wall torch_23: 7880501109670529965
+      Pixel art medieval wall torch_24: -6118640175772196633
+      Pixel art medieval wall torch_25: 1602163242360878183
+      Pixel art medieval wall torch_26: 42274837675204863
+      Pixel art medieval wall torch_27: 4216600715269290457
+      Pixel art medieval wall torch_28: 7646165521535092738
+      Pixel art medieval wall torch_29: 1851042496541384782
+      Pixel art medieval wall torch_3: 8260667536268584682
+      Pixel art medieval wall torch_30: -1845266123915030756
+      Pixel art medieval wall torch_31: 3909450230350139806
+      Pixel art medieval wall torch_32: 8067789446519742990
+      Pixel art medieval wall torch_33: 8916947551659932934
+      Pixel art medieval wall torch_34: -6486159834431073937
+      Pixel art medieval wall torch_35: 6626042945954777558
+      Pixel art medieval wall torch_36: -7453540369685120152
+      Pixel art medieval wall torch_37: -7401898518432391202
+      Pixel art medieval wall torch_38: 7044142851267791662
+      Pixel art medieval wall torch_39: 2284724855312780351
+      Pixel art medieval wall torch_4: -8478859307373378927
+      Pixel art medieval wall torch_40: -3200854863357762182
+      Pixel art medieval wall torch_41: -4445197801656288228
+      Pixel art medieval wall torch_42: 3803424224996404707
+      Pixel art medieval wall torch_43: 1974583517811349984
+      Pixel art medieval wall torch_44: -1757262777855119399
+      Pixel art medieval wall torch_45: 8676059505641709795
+      Pixel art medieval wall torch_46: 8250067147740981704
+      Pixel art medieval wall torch_47: 6245126598809549933
+      Pixel art medieval wall torch_48: -5684316351816131154
+      Pixel art medieval wall torch_49: -4451973053887509861
+      Pixel art medieval wall torch_5: -267337170635737836
+      Pixel art medieval wall torch_50: -3361480327152669999
+      Pixel art medieval wall torch_51: -2861189559581556090
+      Pixel art medieval wall torch_52: 5237449211913913917
+      Pixel art medieval wall torch_53: -1222079383078461127
+      Pixel art medieval wall torch_54: 589918654803344327
+      Pixel art medieval wall torch_55: -8822775586969809006
+      Pixel art medieval wall torch_56: -3108776449929614935
+      Pixel art medieval wall torch_57: 8307122514486337972
+      Pixel art medieval wall torch_58: -1878028257576530289
+      Pixel art medieval wall torch_59: 6720338082624700998
+      Pixel art medieval wall torch_6: -7845756475754917009
+      Pixel art medieval wall torch_60: 7013556163263784405
+      Pixel art medieval wall torch_61: -6067075983318857599
+      Pixel art medieval wall torch_62: 1121575229548595676
+      Pixel art medieval wall torch_63: -8064640740546333767
+      Pixel art medieval wall torch_64: 898594910381269768
+      Pixel art medieval wall torch_65: -6222100667945867171
+      Pixel art medieval wall torch_66: 8403487750129803716
+      Pixel art medieval wall torch_67: 106859786497587446
+      Pixel art medieval wall torch_68: -1881410095652980504
+      Pixel art medieval wall torch_7: -9100502416216417034
+      Pixel art medieval wall torch_8: 509102349756788185
+      Pixel art medieval wall torch_9: 2773466866701076430
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

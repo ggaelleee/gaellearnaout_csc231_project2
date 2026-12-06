@@ -3,7 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class MovingPlatform : MonoBehaviour
 {
-    [SerializeField, Min(0f)] private float travelDistance = 2f;
+    [SerializeField, Min(0f)] private float travelDistance = 12f;
     [SerializeField, Min(0f)] private float speed = 1.5f;
 
     private Rigidbody2D body;

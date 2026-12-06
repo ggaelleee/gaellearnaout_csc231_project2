@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: a65fe0d936754ad42874bd90fad46aa3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 762373623145751644
+    second: Pixel Art Wooden Trolley Platform_0
+  - first:
+      213: 6447474110290825400
+    second: Pixel Art Wooden Trolley Platform_1
+  - first:
+      213: 3817409174799175253
+    second: Pixel Art Wooden Trolley Platform_2
+  - first:
+      213: -5346870621931673826
+    second: Pixel Art Wooden Trolley Platform_3
+  - first:
+      213: 5932711121102131725
+    second: Pixel Art Wooden Trolley Platform_4
+  - first:
+      213: -3472809255145205016
+    second: Pixel Art Wooden Trolley Platform_5
+  - first:
+      213: 4374674528870200243
+    second: Pixel Art Wooden Trolley Platform_6
+  - first:
+      213: 132047164738308326
+    second: Pixel Art Wooden Trolley Platform_7
+  - first:
+      213: 1207173218197966781
+    second: Pixel Art Wooden Trolley Platform_8
+  - first:
+      213: -2375854898089597786
+    second: Pixel Art Wooden Trolley Platform_9
+  - first:
+      213: 7744210490557643567
+    second: Pixel Art Wooden Trolley Platform_10
+  - first:
+      213: 1229637256215394474
+    second: Pixel Art Wooden Trolley Platform_11
+  - first:
+      213: -1257303175534407036
+    second: Pixel Art Wooden Trolley Platform_12
+  - first:
+      213: -7031763629553601101
+    second: Pixel Art Wooden Trolley Platform_13
+  - first:
+      213: -1620458428181055134
+    second: Pixel Art Wooden Trolley Platform_14
+  - first:
+      213: -8873358467151613441
+    second: Pixel Art Wooden Trolley Platform_15
+  - first:
+      213: 210839721833172207
+    second: Pixel Art Wooden Trolley Platform_16
+  - first:
+      213: -3995250646228428345
+    second: Pixel Art Wooden Trolley Platform_17
+  - first:
+      213: -5335879815902795494
+    second: Pixel Art Wooden Trolley Platform_18
+  - first:
+      213: -1840643159691337615
+    second: Pixel Art Wooden Trolley Platform_19
+  - first:
+      213: -8693141297878597899
+    second: Pixel Art Wooden Trolley Platform_20
+  - first:
+      213: 3392990681656834085
+    second: Pixel Art Wooden Trolley Platform_21
+  - first:
+      213: -680886064023314682
+    second: Pixel Art Wooden Trolley Platform_22
+  - first:
+      213: -4679366293209592096
+    second: Pixel Art Wooden Trolley Platform_23
+  - first:
+      213: -791277966955811758
+    second: Pixel Art Wooden Trolley Platform_24
+  - first:
+      213: 885540906550399216
+    second: Pixel Art Wooden Trolley Platform_25
+  - first:
+      213: 9203695214266226403
+    second: Pixel Art Wooden Trolley Platform_26
+  - first:
+      213: 1225447669334358277
+    second: Pixel Art Wooden Trolley Platform_27
+  - first:
+      213: 4940197049881025703
+    second: Pixel Art Wooden Trolley Platform_28
+  - first:
+      213: -4201318069706376475
+    second: Pixel Art Wooden Trolley Platform_29
+  - first:
+      213: 4606662054697137284
+    second: Pixel Art Wooden Trolley Platform_30
+  - first:
+      213: 1346909382067379231
+    second: Pixel Art Wooden Trolley Platform_31
+  - first:
+      213: 9029483537892475158
+    second: Pixel Art Wooden Trolley Platform_32
+  - first:
+      213: 7712319822706368549
+    second: Pixel Art Wooden Trolley Platform_33
+  - first:
+      213: -5823493008632299548
+    second: Pixel Art Wooden Trolley Platform_34
+  - first:
+      213: -4183677746825147547
+    second: Pixel Art Wooden Trolley Platform_35
+  - first:
+      213: -2754153904632961722
+    second: Pixel Art Wooden Trolley Platform_36
+  - first:
+      213: 5179121027525419243
+    second: Pixel Art Wooden Trolley Platform_37
+  - first:
+      213: -7781262891585831420
+    second: Pixel Art Wooden Trolley Platform_38
+  - first:
+      213: 8125787572308442547
+    second: Pixel Art Wooden Trolley Platform_39
+  - first:
+      213: 6881373094095354922
+    second: Pixel Art Wooden Trolley Platform_40
+  - first:
+      213: 1171953672644684881
+    second: Pixel Art Wooden Trolley Platform_41
+  - first:
+      213: -5041558033813570025
+    second: Pixel Art Wooden Trolley Platform_42
+  - first:
+      213: -6741404236127006381
+    second: Pixel Art Wooden Trolley Platform_43
+  - first:
+      213: -7354525554384068195
+    second: Pixel Art Wooden Trolley Platform_44
+  - first:
+      213: 5829710835455733165
+    second: Pixel Art Wooden Trolley Platform_45
+  - first:
+      213: 6472606781511196566
+    second: Pixel Art Wooden Trolley Platform_46
+  - first:
+      213: -4965586498948988548
+    second: Pixel Art Wooden Trolley Platform_47
+  - first:
+      213: -8865347109062791960
+    second: Pixel Art Wooden Trolley Platform_48
+  - first:
+      213: -4395368609703098252
+    second: Pixel Art Wooden Trolley Platform_49
+  - first:
+      213: -2354538996490554090
+    second: Pixel Art Wooden Trolley Platform_50
+  - first:
+      213: 4115189250621902357
+    second: Pixel Art Wooden Trolley Platform_51
+  - first:
+      213: 1250097636806642125
+    second: Pixel Art Wooden Trolley Platform_52
+  - first:
+      213: -798038264972086890
+    second: Pixel Art Wooden Trolley Platform_53
+  - first:
+      213: 421132635936149103
+    second: Pixel Art Wooden Trolley Platform_54
+  - first:
+      213: -1093621710310990948
+    second: Pixel Art Wooden Trolley Platform_55
+  - first:
+      213: -3465953566082145093
+    second: Pixel Art Wooden Trolley Platform_56
+  - first:
+      213: -5179692973351051772
+    second: Pixel Art Wooden Trolley Platform_57
+  - first:
+      213: 1433951902523476533
+    second: Pixel Art Wooden Trolley Platform_58
+  - first:
+      213: 3466553698151200253
+    second: Pixel Art Wooden Trolley Platform_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_0
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 626
+        width: 116
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54eab165ce749a00800000000000000
+      internalID: 762373623145751644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_1
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 628
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0996a0b870a7950800000000000000
+      internalID: 6447474110290825400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_2
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 616
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ec8324b692af430800000000000000
+      internalID: 3817409174799175253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 642
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e176acf8f791cc5b0800000000000000
+      internalID: -5346870621931673826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_4
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 628
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d025d40f459355250800000000000000
+      internalID: 5932711121102131725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_5
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 628
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e29166d16a1ecfc0800000000000000
+      internalID: -3472809255145205016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_6
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 616
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3f1455e47f5bc30800000000000000
+      internalID: 4374674528870200243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_7
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 626
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e803db523025d100800000000000000
+      internalID: 132047164738308326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_8
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 626
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf0e0565adb0c010800000000000000
+      internalID: 1207173218197966781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_9
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 663
+        width: 63
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a46f79de84470fd0800000000000000
+      internalID: -2375854898089597786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_10
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 649
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bba8b1966f87b60800000000000000
+      internalID: 7744210490557643567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_11
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 626
+        width: 61
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8fd43d19c801110800000000000000
+      internalID: 1229637256215394474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_12
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 644
+        width: 43
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4821d4f5c692d8ee0800000000000000
+      internalID: -1257303175534407036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_13
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 665
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b532fb1c382a6e90800000000000000
+      internalID: -7031763629553601101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_14
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 644
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269faf625a9f289e0800000000000000
+      internalID: -1620458428181055134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_15
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 657
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff139b8bc7f7bd480800000000000000
+      internalID: -8873358467151613441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_16
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 612
+        width: 73
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec88642c9d0de200800000000000000
+      internalID: 210839721833172207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_17
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 628
+        width: 228
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c997ea74b40e88c0800000000000000
+      internalID: -3995250646228428345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_18
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 629
+        width: 78
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19efe0049523f5b0800000000000000
+      internalID: -5335879815902795494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_19
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 633
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17068546cc8b476e0800000000000000
+      internalID: -1840643159691337615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_20
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 641
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fefaad3c02cb5780800000000000000
+      internalID: -8693141297878597899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_21
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 626
+        width: 94
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528bd525c03561f20800000000000000
+      internalID: 3392990681656834085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_22
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 634
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f50657bb10d86f0800000000000000
+      internalID: -680886064023314682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_23
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 634
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee4e4f062d8f0fb0800000000000000
+      internalID: -4679366293209592096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_24
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 612
+        width: 57
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c6105a1e0d405f0800000000000000
+      internalID: -791277966955811758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_25
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 616
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0930143c21a4c00800000000000000
+      internalID: 885540906550399216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_26
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 642
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e61d4bb8081abf70800000000000000
+      internalID: 9203695214266226403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_27
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 638
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509318d992aa10110800000000000000
+      internalID: 1225447669334358277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_28
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 639
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac5796ea0b1f8440800000000000000
+      internalID: 4940197049881025703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_29
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 642
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eab8b2a97be1b5c0800000000000000
+      internalID: -4201318069706376475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_30
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 643
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4847e7a4bb62eef30800000000000000
+      internalID: 4606662054697137284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_31
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 640
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c54ce52fe21b210800000000000000
+      internalID: 1346909382067379231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_32
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 634
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611815dff6b2f4d70800000000000000
+      internalID: 9029483537892475158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_33
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 636
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520ed92640aa70b60800000000000000
+      internalID: 7712319822706368549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_34
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 17
+        width: 2141
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef308c76fbce2fa0800000000000000
+      internalID: -5823493008632299548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_35
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 608
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bc7cd514790f5c0800000000000000
+      internalID: -4183677746825147547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_36
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 631
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645e899ad9747c9d0800000000000000
+      internalID: -2754153904632961722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_37
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 628
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0a866622fefd740800000000000000
+      internalID: 5179121027525419243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_38
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 622
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ef81380a6630490800000000000000
+      internalID: -7781262891585831420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_39
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 624
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd7ab7aeb894c070800000000000000
+      internalID: 8125787572308442547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_40
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 616
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cfb78be5c8f7f50800000000000000
+      internalID: 6881373094095354922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_41
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 626
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c633fe7ad934010800000000000000
+      internalID: 1171953672644684881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_42
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 604
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e7608fda9c80ab0800000000000000
+      internalID: -5041558033813570025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_43
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 600
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35116529098b172a0800000000000000
+      internalID: -6741404236127006381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_44
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 128
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91a76769f97fe990800000000000000
+      internalID: -7354525554384068195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_45
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 114
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dada5922e1b47e050800000000000000
+      internalID: 5829710835455733165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_46
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 114
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f52ce039153d950800000000000000
+      internalID: 6472606781511196566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_47
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 112
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c718ba45361b61bb0800000000000000
+      internalID: -4965586498948988548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_48
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 122
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eca6c166c5f7f480800000000000000
+      internalID: -8865347109062791960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_49
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 126
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4788eb189838003c0800000000000000
+      internalID: -4395368609703098252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_50
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 127
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6153060f14ff25fd0800000000000000
+      internalID: -2354538996490554090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_51
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 112
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e03daf1d61c1930800000000000000
+      internalID: 4115189250621902357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_52
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 85
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc94a686d2d395110800000000000000
+      internalID: 1250097636806642125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_53
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 63
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6917b2b1d6ccce4f0800000000000000
+      internalID: -798038264972086890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_54
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 70
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e4c40b6e928d500800000000000000
+      internalID: 421132635936149103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_55
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 71
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b124649dca2d0f0800000000000000
+      internalID: -1093621710310990948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_56
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 43
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4eca5589576efc0800000000000000
+      internalID: -3465953566082145093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_57
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 25
+        width: 67
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ed2d51fa80e18b0800000000000000
+      internalID: -5179692973351051772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_58
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a48ee68ab66e310800000000000000
+      internalID: 1433951902523476533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Wooden Trolley Platform_59
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 31
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df57e1dc83cab1030800000000000000
+      internalID: 3466553698151200253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Wooden Trolley Platform_0: 762373623145751644
+      Pixel Art Wooden Trolley Platform_1: 6447474110290825400
+      Pixel Art Wooden Trolley Platform_10: 7744210490557643567
+      Pixel Art Wooden Trolley Platform_11: 1229637256215394474
+      Pixel Art Wooden Trolley Platform_12: -1257303175534407036
+      Pixel Art Wooden Trolley Platform_13: -7031763629553601101
+      Pixel Art Wooden Trolley Platform_14: -1620458428181055134
+      Pixel Art Wooden Trolley Platform_15: -8873358467151613441
+      Pixel Art Wooden Trolley Platform_16: 210839721833172207
+      Pixel Art Wooden Trolley Platform_17: -3995250646228428345
+      Pixel Art Wooden Trolley Platform_18: -5335879815902795494
+      Pixel Art Wooden Trolley Platform_19: -1840643159691337615
+      Pixel Art Wooden Trolley Platform_2: 3817409174799175253
+      Pixel Art Wooden Trolley Platform_20: -8693141297878597899
+      Pixel Art Wooden Trolley Platform_21: 3392990681656834085
+      Pixel Art Wooden Trolley Platform_22: -680886064023314682
+      Pixel Art Wooden Trolley Platform_23: -4679366293209592096
+      Pixel Art Wooden Trolley Platform_24: -791277966955811758
+      Pixel Art Wooden Trolley Platform_25: 885540906550399216
+      Pixel Art Wooden Trolley Platform_26: 9203695214266226403
+      Pixel Art Wooden Trolley Platform_27: 1225447669334358277
+      Pixel Art Wooden Trolley Platform_28: 4940197049881025703
+      Pixel Art Wooden Trolley Platform_29: -4201318069706376475
+      Pixel Art Wooden Trolley Platform_3: -5346870621931673826
+      Pixel Art Wooden Trolley Platform_30: 4606662054697137284
+      Pixel Art Wooden Trolley Platform_31: 1346909382067379231
+      Pixel Art Wooden Trolley Platform_32: 9029483537892475158
+      Pixel Art Wooden Trolley Platform_33: 7712319822706368549
+      Pixel Art Wooden Trolley Platform_34: -5823493008632299548
+      Pixel Art Wooden Trolley Platform_35: -4183677746825147547
+      Pixel Art Wooden Trolley Platform_36: -2754153904632961722
+      Pixel Art Wooden Trolley Platform_37: 5179121027525419243
+      Pixel Art Wooden Trolley Platform_38: -7781262891585831420
+      Pixel Art Wooden Trolley Platform_39: 8125787572308442547
+      Pixel Art Wooden Trolley Platform_4: 5932711121102131725
+      Pixel Art Wooden Trolley Platform_40: 6881373094095354922
+      Pixel Art Wooden Trolley Platform_41: 1171953672644684881
+      Pixel Art Wooden Trolley Platform_42: -5041558033813570025
+      Pixel Art Wooden Trolley Platform_43: -6741404236127006381
+      Pixel Art Wooden Trolley Platform_44: -7354525554384068195
+      Pixel Art Wooden Trolley Platform_45: 5829710835455733165
+      Pixel Art Wooden Trolley Platform_46: 6472606781511196566
+      Pixel Art Wooden Trolley Platform_47: -4965586498948988548
+      Pixel Art Wooden Trolley Platform_48: -8865347109062791960
+      Pixel Art Wooden Trolley Platform_49: -4395368609703098252
+      Pixel Art Wooden Trolley Platform_5: -3472809255145205016
+      Pixel Art Wooden Trolley Platform_50: -2354538996490554090
+      Pixel Art Wooden Trolley Platform_51: 4115189250621902357
+      Pixel Art Wooden Trolley Platform_52: 1250097636806642125
+      Pixel Art Wooden Trolley Platform_53: -798038264972086890
+      Pixel Art Wooden Trolley Platform_54: 421132635936149103
+      Pixel Art Wooden Trolley Platform_55: -1093621710310990948
+      Pixel Art Wooden Trolley Platform_56: -3465953566082145093
+      Pixel Art Wooden Trolley Platform_57: -5179692973351051772
+      Pixel Art Wooden Trolley Platform_58: 1433951902523476533
+      Pixel Art Wooden Trolley Platform_59: 3466553698151200253
+      Pixel Art Wooden Trolley Platform_6: 4374674528870200243
+      Pixel Art Wooden Trolley Platform_7: 132047164738308326
+      Pixel Art Wooden Trolley Platform_8: 1207173218197966781
+      Pixel Art Wooden Trolley Platform_9: -2375854898089597786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

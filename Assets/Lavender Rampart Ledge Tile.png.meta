@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 9ac8c261b379d58428e1ab1ee9cc88b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5830909029994375864
+    second: Lavender Rampart Ledge Tile_0
+  - first:
+      213: 7616369159974139765
+    second: Lavender Rampart Ledge Tile_1
+  - first:
+      213: 2221186482014528227
+    second: Lavender Rampart Ledge Tile_2
+  - first:
+      213: 2727101555909155436
+    second: Lavender Rampart Ledge Tile_3
+  - first:
+      213: 5948316388183587850
+    second: Lavender Rampart Ledge Tile_4
+  - first:
+      213: 4260858110972644302
+    second: Lavender Rampart Ledge Tile_5
+  - first:
+      213: -2779867749226842086
+    second: Lavender Rampart Ledge Tile_6
+  - first:
+      213: 164272755967706681
+    second: Lavender Rampart Ledge Tile_7
+  - first:
+      213: -1333148286567801423
+    second: Lavender Rampart Ledge Tile_8
+  - first:
+      213: -1246871444736394856
+    second: Lavender Rampart Ledge Tile_9
+  - first:
+      213: -7863491655137668958
+    second: Lavender Rampart Ledge Tile_10
+  - first:
+      213: 7324247178076346486
+    second: Lavender Rampart Ledge Tile_11
+  - first:
+      213: -6900909840418203516
+    second: Lavender Rampart Ledge Tile_12
+  - first:
+      213: 5490786352093081228
+    second: Lavender Rampart Ledge Tile_13
+  - first:
+      213: -200027133174231703
+    second: Lavender Rampart Ledge Tile_14
+  - first:
+      213: 4333412965287067387
+    second: Lavender Rampart Ledge Tile_15
+  - first:
+      213: 8527558507713419603
+    second: Lavender Rampart Ledge Tile_16
+  - first:
+      213: -5434705688388490103
+    second: Lavender Rampart Ledge Tile_17
+  - first:
+      213: -4309090517443894887
+    second: Lavender Rampart Ledge Tile_18
+  - first:
+      213: 4461402495553961605
+    second: Lavender Rampart Ledge Tile_19
+  - first:
+      213: 7283707932154423995
+    second: Lavender Rampart Ledge Tile_20
+  - first:
+      213: -5447260418593306223
+    second: Lavender Rampart Ledge Tile_21
+  - first:
+      213: -2932284463484092716
+    second: Lavender Rampart Ledge Tile_22
+  - first:
+      213: 6466686259182233829
+    second: Lavender Rampart Ledge Tile_23
+  - first:
+      213: 8091429318068664110
+    second: Lavender Rampart Ledge Tile_24
+  - first:
+      213: 5370248810591841306
+    second: Lavender Rampart Ledge Tile_25
+  - first:
+      213: -2475926516278312879
+    second: Lavender Rampart Ledge Tile_26
+  - first:
+      213: -534342902159704890
+    second: Lavender Rampart Ledge Tile_27
+  - first:
+      213: -3934531493187925275
+    second: Lavender Rampart Ledge Tile_28
+  - first:
+      213: -5835175286267761714
+    second: Lavender Rampart Ledge Tile_29
+  - first:
+      213: 967022908765685536
+    second: Lavender Rampart Ledge Tile_30
+  - first:
+      213: -3905185526159114611
+    second: Lavender Rampart Ledge Tile_31
+  - first:
+      213: 1995898954239638762
+    second: Lavender Rampart Ledge Tile_32
+  - first:
+      213: 2239729935002062902
+    second: Lavender Rampart Ledge Tile_33
+  - first:
+      213: -48507401716613460
+    second: Lavender Rampart Ledge Tile_34
+  - first:
+      213: 2232151649156746959
+    second: Lavender Rampart Ledge Tile_35
+  - first:
+      213: -2598266610406421615
+    second: Lavender Rampart Ledge Tile_36
+  - first:
+      213: -9007432620166027711
+    second: Lavender Rampart Ledge Tile_37
+  - first:
+      213: -3293531468290374809
+    second: Lavender Rampart Ledge Tile_38
+  - first:
+      213: 2871992846426234156
+    second: Lavender Rampart Ledge Tile_39
+  - first:
+      213: 5240654335395283653
+    second: Lavender Rampart Ledge Tile_40
+  - first:
+      213: 6750119895647895702
+    second: Lavender Rampart Ledge Tile_41
+  - first:
+      213: -3876776559642895343
+    second: Lavender Rampart Ledge Tile_42
+  - first:
+      213: -3968305371452707624
+    second: Lavender Rampart Ledge Tile_43
+  - first:
+      213: -7826522731861890586
+    second: Lavender Rampart Ledge Tile_44
+  - first:
+      213: -2375810137784316809
+    second: Lavender Rampart Ledge Tile_45
+  - first:
+      213: -3648257046539441930
+    second: Lavender Rampart Ledge Tile_46
+  - first:
+      213: 3505807284768277788
+    second: Lavender Rampart Ledge Tile_47
+  - first:
+      213: 2885655126483109411
+    second: Lavender Rampart Ledge Tile_48
+  - first:
+      213: 3744056918468482183
+    second: Lavender Rampart Ledge Tile_49
+  - first:
+      213: 5722360960811718067
+    second: Lavender Rampart Ledge Tile_50
+  - first:
+      213: 8247173427303659911
+    second: Lavender Rampart Ledge Tile_51
+  - first:
+      213: 7359946988131725158
+    second: Lavender Rampart Ledge Tile_52
+  - first:
+      213: -2120585758076203851
+    second: Lavender Rampart Ledge Tile_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_0
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 658
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8baae6a8edc8be050800000000000000
+      internalID: 5830909029994375864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_1
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 654
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577bf72d567c2b960800000000000000
+      internalID: 7616369159974139765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_2
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 660
+        width: 72
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e22068465d33de10800000000000000
+      internalID: 2221186482014528227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_3
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 654
+        width: 89
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a51629a6c98d520800000000000000
+      internalID: 2727101555909155436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_4
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 685
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c31515d3aac8250800000000000000
+      internalID: 5948316388183587850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_5
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 679
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbcdde70eb912b30800000000000000
+      internalID: 4260858110972644302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_6
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 684
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18f4cca20deb69d0800000000000000
+      internalID: -2779867749226842086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_7
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 679
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936cab1833d974200800000000000000
+      internalID: 164272755967706681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_8
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 662
+        width: 71
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd943a52b4bf7de0800000000000000
+      internalID: -1333148286567801423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_9
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 666
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899b8e7f60932bee0800000000000000
+      internalID: -1246871444736394856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_10
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 664
+        width: 85
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0554190044fd290800000000000000
+      internalID: -7863491655137668958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_11
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 652
+        width: 100
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678d560c004f4a560800000000000000
+      internalID: 7324247178076346486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_12
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 679
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48810ee001b0b30a0800000000000000
+      internalID: -6900909840418203516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_13
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 684
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e22168811333c40800000000000000
+      internalID: 5490786352093081228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_14
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 662
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dc5b5d16c593df0800000000000000
+      internalID: -200027133174231703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_15
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 662
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfef10de120632c30800000000000000
+      internalID: 4333412965287067387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_16
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 662
+        width: 79
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3595e952849f75670800000000000000
+      internalID: 8527558507713419603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_17
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 677
+        width: 68
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c2fc088fb0494b0800000000000000
+      internalID: -5434705688388490103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_18
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 654
+        width: 174
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991a0c241090334c0800000000000000
+      internalID: -4309090517443894887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_19
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 652
+        width: 122
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ef883aee51aed30800000000000000
+      internalID: 4461402495553961605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_20
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 662
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba62c706cde41560800000000000000
+      internalID: 7283707932154423995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_21
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 654
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19943b692817764b0800000000000000
+      internalID: -5447260418593306223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_22
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 662
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de32adf0de6e47d0800000000000000
+      internalID: -2932284463484092716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_23
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 652
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8e47804e84eb950800000000000000
+      internalID: 6466686259182233829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_24
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 683
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27f9a438188a4070800000000000000
+      internalID: 8091429318068664110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_25
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 664
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c6ac627d4f68a40800000000000000
+      internalID: 5370248810591841306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_26
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 677
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150c24393fdb3add0800000000000000
+      internalID: -2475926516278312879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_27
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 669
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccf48826f1a598f0800000000000000
+      internalID: -534342902159704890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_28
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 681
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea42f6f37cb569c0800000000000000
+      internalID: -3934531493187925275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_29
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 652
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb2fd34efa450fa0800000000000000
+      internalID: -5835175286267761714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_30
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 650
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027c4a6463e8b6d00800000000000000
+      internalID: 967022908765685536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_31
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 687
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ef94b547efdc9c0800000000000000
+      internalID: -3905185526159114611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_32
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 658
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecf60f268bd2bb10800000000000000
+      internalID: 1995898954239638762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_33
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 681
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6305b90628e151f10800000000000000
+      internalID: 2239729935002062902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_34
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 25
+        width: 1947
+        height: 631
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae34bf66caa35ff0800000000000000
+      internalID: -48507401716613460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_35
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 656
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce4ac439123afe10800000000000000
+      internalID: 2232151649156746959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_36
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 638
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b87f6b84a11fbd0800000000000000
+      internalID: -2598266610406421615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_37
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 648
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146ecb061cb2ff280800000000000000
+      internalID: -9007432620166027711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_38
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 112
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7634bf754960b42d0800000000000000
+      internalID: -3293531468290374809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_39
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 128
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dd2b0074e5bd720800000000000000
+      internalID: 2871992846426234156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_40
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 128
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2c8d31a5b8ab840800000000000000
+      internalID: 5240654335395283653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_41
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 128
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690c36b084e3dad50800000000000000
+      internalID: 6750119895647895702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_42
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 126
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c9ce0524ce23ac0800000000000000
+      internalID: -3876776559642895343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_43
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 131
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc69462a4fbde8c0800000000000000
+      internalID: -3968305371452707624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_44
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 126
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e92ad4ca0b926390800000000000000
+      internalID: -7826522731861890586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_45
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 130
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c089b644d670fd0800000000000000
+      internalID: -2375810137784316809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_46
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 120
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f863b3ab89ce5dc0800000000000000
+      internalID: -3648257046539441930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_47
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 114
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c150793a62127a030800000000000000
+      internalID: 3505807284768277788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_48
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 98
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3268f467c08eb0820800000000000000
+      internalID: 2885655126483109411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_49
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 100
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78458243eef85f330800000000000000
+      internalID: 3744056918468482183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_50
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 94
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5deb9b9f8e96f40800000000000000
+      internalID: 5722360960811718067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_51
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 80
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789b9776988d37270800000000000000
+      internalID: 8247173427303659911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_52
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 91
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f2c418ac8c32660800000000000000
+      internalID: 7359946988131725158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavender Rampart Ledge Tile_53
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 80
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc8d160d7a2292e0800000000000000
+      internalID: -2120585758076203851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lavender Rampart Ledge Tile_0: 5830909029994375864
+      Lavender Rampart Ledge Tile_1: 7616369159974139765
+      Lavender Rampart Ledge Tile_10: -7863491655137668958
+      Lavender Rampart Ledge Tile_11: 7324247178076346486
+      Lavender Rampart Ledge Tile_12: -6900909840418203516
+      Lavender Rampart Ledge Tile_13: 5490786352093081228
+      Lavender Rampart Ledge Tile_14: -200027133174231703
+      Lavender Rampart Ledge Tile_15: 4333412965287067387
+      Lavender Rampart Ledge Tile_16: 8527558507713419603
+      Lavender Rampart Ledge Tile_17: -5434705688388490103
+      Lavender Rampart Ledge Tile_18: -4309090517443894887
+      Lavender Rampart Ledge Tile_19: 4461402495553961605
+      Lavender Rampart Ledge Tile_2: 2221186482014528227
+      Lavender Rampart Ledge Tile_20: 7283707932154423995
+      Lavender Rampart Ledge Tile_21: -5447260418593306223
+      Lavender Rampart Ledge Tile_22: -2932284463484092716
+      Lavender Rampart Ledge Tile_23: 6466686259182233829
+      Lavender Rampart Ledge Tile_24: 8091429318068664110
+      Lavender Rampart Ledge Tile_25: 5370248810591841306
+      Lavender Rampart Ledge Tile_26: -2475926516278312879
+      Lavender Rampart Ledge Tile_27: -534342902159704890
+      Lavender Rampart Ledge Tile_28: -3934531493187925275
+      Lavender Rampart Ledge Tile_29: -5835175286267761714
+      Lavender Rampart Ledge Tile_3: 2727101555909155436
+      Lavender Rampart Ledge Tile_30: 967022908765685536
+      Lavender Rampart Ledge Tile_31: -3905185526159114611
+      Lavender Rampart Ledge Tile_32: 1995898954239638762
+      Lavender Rampart Ledge Tile_33: 2239729935002062902
+      Lavender Rampart Ledge Tile_34: -48507401716613460
+      Lavender Rampart Ledge Tile_35: 2232151649156746959
+      Lavender Rampart Ledge Tile_36: -2598266610406421615
+      Lavender Rampart Ledge Tile_37: -9007432620166027711
+      Lavender Rampart Ledge Tile_38: -3293531468290374809
+      Lavender Rampart Ledge Tile_39: 2871992846426234156
+      Lavender Rampart Ledge Tile_4: 5948316388183587850
+      Lavender Rampart Ledge Tile_40: 5240654335395283653
+      Lavender Rampart Ledge Tile_41: 6750119895647895702
+      Lavender Rampart Ledge Tile_42: -3876776559642895343
+      Lavender Rampart Ledge Tile_43: -3968305371452707624
+      Lavender Rampart Ledge Tile_44: -7826522731861890586
+      Lavender Rampart Ledge Tile_45: -2375810137784316809
+      Lavender Rampart Ledge Tile_46: -3648257046539441930
+      Lavender Rampart Ledge Tile_47: 3505807284768277788
+      Lavender Rampart Ledge Tile_48: 2885655126483109411
+      Lavender Rampart Ledge Tile_49: 3744056918468482183
+      Lavender Rampart Ledge Tile_5: 4260858110972644302
+      Lavender Rampart Ledge Tile_50: 5722360960811718067
+      Lavender Rampart Ledge Tile_51: 8247173427303659911
+      Lavender Rampart Ledge Tile_52: 7359946988131725158
+      Lavender Rampart Ledge Tile_53: -2120585758076203851
+      Lavender Rampart Ledge Tile_6: -2779867749226842086
+      Lavender Rampart Ledge Tile_7: 164272755967706681
+      Lavender Rampart Ledge Tile_8: -1333148286567801423
+      Lavender Rampart Ledge Tile_9: -1246871444736394856
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -7435,6 +7435,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelExit
   winMessage: {fileID: 1002537192}
+  nextSceneOnEnter: Level03
 --- !u!1 &516280608
 GameObject:
   m_ObjectHideFlags: 0

@@ -24,9 +24,9 @@ public class LevelExit : MonoBehaviour
         GetComponent<BoxCollider2D>().enabled = false;
     }
 
-    public void ContinueToLevel02()
+    public void ContinueToLevel03()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("Level02");
+        SceneManager.LoadScene("Level03");
     }
 }
